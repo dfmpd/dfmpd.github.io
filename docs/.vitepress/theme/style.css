@@ -1,0 +1,66 @@
+/* SPDX-FileCopyrightText: 2026 dot-1245
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
+
+:root {
+  --vp-font-family-base: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN',
+    'Yu Gothic', 'Meiryo', sans-serif;
+}
+
+.VPHero .text {
+  max-width: 100%;
+  font-size: clamp(1.5rem, 5vw, 3.5rem);
+  line-height: 1.4;
+  letter-spacing: normal;
+}
+
+.VPHero .hero-line {
+  display: block;
+  white-space: nowrap;
+}
+
+.VPHero:not(.has-image) .main {
+  width: 100%;
+}
+
+.VPHero .name {
+  max-width: 100%;
+  font-size: clamp(1.75rem, 4vw, 3.5rem);
+  line-height: 1.3;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: normal;
+  text-wrap: balance;
+}
+
+.VPHero .name.clip {
+  color: var(--vp-c-brand-1);
+  background: none;
+  -webkit-text-fill-color: currentColor;
+}
+
+.VPHero .hero-author {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.15em;
+}
+
+.VPHero .hero-author:hover {
+  color: var(--vp-c-brand-2);
+}
+
+.VPHero .hero-author:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+/* Longer English phrases need a smaller scale than the Japanese heading. */
+html[lang="en"] .VPHero .text {
+  font-size: clamp(1.125rem, 4vw, 3rem);
+}
+
+.mermaid {
+  overflow-x: auto;
+}

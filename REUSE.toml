@@ -1,0 +1,46 @@
+# SPDX-FileCopyrightText: 2026 dot-1245
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+version = 1
+
+# Cover project metadata and files without complete inline SPDX notices.
+# Existing per-file notices take precedence; do not override third-party notices.
+[[annotations]]
+path = [
+  "REUSE.toml",
+  ".gitignore",
+  "package.json",
+  "package-lock.json",
+  "**/*.mts",
+  "*.go",
+  "**/*.go",
+  "*.py",
+  "**/*.py",
+  "*.js",
+  "**/*.js",
+  "*.ts",
+  "**/*.ts",
+  "*.tsx",
+  "**/*.tsx",
+  "*.jsx",
+  "**/*.jsx",
+  "*.css",
+  "**/*.css",
+  "*.html",
+  "**/*.html",
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 dot-1245"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+# Website prose and documentation; implementation code remains AGPL.
+[[annotations]]
+path = [
+  "*.md",
+  "**/*.md",
+  "docs/**",
+  "content/**",
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 dot-1245"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
