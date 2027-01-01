@@ -5,6 +5,10 @@ import { defineConfig } from 'vitepress'
 import { withMermaid } from 'vitepress-plugin-mermaid'
 import { sidebar } from './navigation'
 
+const footer = {
+  message: '<a href="https://github.com/dfmpd/dfmpd.github.io/blob/main/LICENSES/CC-BY-SA-4.0.txt" aria-label="Documentation: Creative Commons Attribution-ShareAlike 4.0">CC BY-SA 4.0</a> / <a href="https://github.com/dfmpd/dfmpd.github.io/blob/main/LICENSE" aria-label="Site code: GNU Affero General Public License version 3 or later">AGPL 3.0+</a> · Copyright © 2026 dot-1245'
+}
+
 export default withMermaid(defineConfig({
   title: 'DFMPD',
   description: 'A modular music daemon from FLOSS hell.',
@@ -28,10 +32,7 @@ export default withMermaid(defineConfig({
         darkModeSwitchLabel: '表示テーマ',
         langMenuLabel: '言語',
         skipToContentLabel: '本文へ移動',
-        footer: {
-          message: '文書: CC BY-SA 4.0 / サイト実装: AGPL-3.0-or-later',
-          copyright: 'Copyright © 2026 dot-1245'
-        }
+        footer
       }
     },
     en: {
@@ -51,10 +52,7 @@ export default withMermaid(defineConfig({
         darkModeSwitchLabel: 'Appearance',
         langMenuLabel: 'Language',
         skipToContentLabel: 'Skip to content',
-        footer: {
-          message: 'Documentation: CC BY-SA 4.0 / Site code: AGPL-3.0-or-later',
-          copyright: 'Copyright © 2026 dot-1245'
-        }
+        footer
       }
     }
   },
