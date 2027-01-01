@@ -6,7 +6,7 @@ import { withMermaid } from 'vitepress-plugin-mermaid'
 import { sidebar } from './navigation'
 
 const footer = {
-  message: '<a href="https://github.com/dfmpd/dfmpd.github.io/blob/main/LICENSES/CC-BY-SA-4.0.txt" aria-label="Documentation: Creative Commons Attribution-ShareAlike 4.0">CC BY-SA 4.0</a> / <a href="https://github.com/dfmpd/dfmpd.github.io/blob/main/LICENSE" aria-label="Site code: GNU Affero General Public License version 3 or later">AGPL 3.0+</a> · Copyright © 2026 dot-1245'
+  message: '© dot-1245 2026 · <a href="https://github.com/dfmpd/dfmpd.github.io/blob/main/LICENSES/CC-BY-SA-4.0.txt" aria-label="Documentation: Creative Commons Attribution-ShareAlike 4.0">CC BY-SA 4.0</a> / <a href="https://github.com/dfmpd/dfmpd.github.io/blob/main/LICENSE" aria-label="Site code: GNU Affero General Public License version 3 or later">AGPL 3.0+</a>'
 }
 
 export default withMermaid(defineConfig({
