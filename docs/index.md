@@ -19,6 +19,3 @@ hero:
 
 <!-- SPDX-FileCopyrightText: 2026 dot-1245 -->
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-
-[最初の一曲を再生する](/users/tutorials/first-playback)、[アカウントを登録する](/users/how-to/accounts)、
-[仕組みを理解する](/dev/explanation/architecture)。目的に合わせて読み始めてください。

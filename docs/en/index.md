@@ -19,6 +19,3 @@ hero:
 
 <!-- SPDX-FileCopyrightText: 2026 dot-1245 -->
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-
-[Play your first track](/en/users/tutorials/first-playback), [add an account](/en/users/how-to/accounts),
-or [understand the architecture](/en/dev/explanation/architecture).
